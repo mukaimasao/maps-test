@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --background: #f5f7fb;
+  --foreground: #172033;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  font-family: inherit;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px;
+}
+
+.city-marker {
+  align-items: center;
+  background: #0f766e;
+  border: 3px solid #ffffff;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px rgba(15, 118, 110, 0.28);
+  color: #ffffff;
+  display: flex;
+  font-size: 14px;
+  font-weight: 800;
+  height: 40px;
+  justify-content: center;
+  width: 40px;
+}
+
+.city-marker-active {
+  background: #e11d48;
+  box-shadow: 0 12px 28px rgba(225, 29, 72, 0.32);
+}
+
+.ej-marker {
+  align-items: center;
+  background: #ffffff;
+  border: 2px solid #0f766e;
+  border-radius: 10px;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.22);
+  display: flex;
+  height: 48px;
+  justify-content: center;
+  overflow: hidden;
+  width: 48px;
+}
+
+.ej-marker img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.ej-cluster-marker {
+  align-items: center;
+  background: #111827;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.24);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  font-size: 10px;
+  font-weight: 700;
+  height: 54px;
+  justify-content: center;
+  line-height: 1.1;
+  width: 54px;
+}
+
+.ej-cluster-marker strong {
+  font-size: 18px;
+}
